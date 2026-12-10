@@ -1,6 +1,6 @@
 Requirements - OceanDirectAPI from Oceanoptics, rest all packages can be installed via pip
 
-Measure FROG data using a spectrometer from OceanView and an Agilis delay line. Upto 2 spectrometers can be used. Data from 2 spectrometers will be stitched together.  
+Measure FROG data using a spectrometer from OceanView or yokogawa OSA and movements using Agilis delay line. Upto 2 spectrometers can be used. Data from 2 spectrometers will be stitched together.  
 
 GUI STRUCTURE:
 - 5 Tabs (4 steps for FROG retrieval, last one blank for now)
